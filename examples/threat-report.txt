@@ -1,0 +1,8 @@
+Threat report (fictional sample for testing)
+
+The actor sent invoices from billing[at]contoso-invoices[.]com. The lure linked to
+hxxps://cdn.evil-updates[.]net/payload/stage2.ps1 which pulled a second stage from
+hxxp://203.0.113[.]10/drop.exe. The implant beaconed to 198.51.100.23 over 443.
+
+Dropped file SHA256: 2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae
+Initial access exploited CVE-2024-3400. Observed techniques: T1566.001, T1059.001, T1105.
