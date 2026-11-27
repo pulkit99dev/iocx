@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iocx"
+version = "1.0.0"
+description = "Extract, refang, defang and hunt indicators of compromise. Generates KQL for Defender XDR and Sentinel."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Pulkit Nagpal"}]
+keywords = ["ioc", "threat-intel", "kql", "defender", "sentinel", "dfir", "soc"]
+
+[project.scripts]
+iocx = "iocx:main"
+
+[tool.setuptools]
+py-modules = ["iocx"]
